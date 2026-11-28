@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Letterbox Color for YouTube",
+  "name": "Letterbox Color",
   "version": "1.0.0",
   "description": "Change the color of the black bars around YouTube videos.",
   "permissions": ["storage"],

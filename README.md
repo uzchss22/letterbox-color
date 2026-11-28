@@ -1,4 +1,4 @@
-# Letterbox Color for YouTube
+# Letterbox Color
 
 유튜브 영상의 검은 여백을 원하는 색으로 바꾸는 브라우저 확장 프로그램.
 
