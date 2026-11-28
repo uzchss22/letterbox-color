@@ -1,0 +1,4 @@
+/* The end screen (.ended-mode) stays black so its white text remains readable. */
+html[data-letterbox] #movie_player:not(.ended-mode) {
+  background: var(--letterbox-background);
+}

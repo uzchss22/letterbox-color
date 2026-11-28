@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Letterbox settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <label class="row">
+    <span>Enabled</span>
+    <input type="checkbox" id="enabled">
+  </label>
+
+  <fieldset id="options">
+    <div class="swatches" id="presets"></div>
+
+    <div class="swatches custom">
+      <input type="radio" class="swatch add" name="selected" value="custom-solid"
+             title="Custom color" aria-label="Custom color">
+      <input type="radio" class="swatch add" name="selected" value="custom-gradient"
+             title="Custom gradient" aria-label="Custom gradient">
+    </div>
+
+    <div class="colors">
+      <label id="color-field">Color <input type="color" id="color"></label>
+      <label id="start-field">Start <input type="color" id="gradientStart"></label>
+      <label id="end-field">End <input type="color" id="gradientEnd"></label>
+    </div>
+  </fieldset>
+
+  <script src="defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
